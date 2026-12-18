@@ -540,7 +540,7 @@
 					"cvmRequiredLimit": "5000",
 					"onDeviceCvmTransactionLimit": "999999",
 					"terminalCapabilities": "E060C8",
-					"terminalCapabilitiesNoCvm": "E008C8",
+					"terminalCapabilitiesNoCvm": "E088C8",
 					"additionalTerminalCapabilities": "6000002001",
 					"emvApplicationVersionList": "0002",
 					"msdApplicationVersionList": "0001",
